@@ -1,0 +1,35 @@
+POST /api/data/v9.0/$batch HTTP/2
+Host: org-example.crm.dynamics.com
+Content-Length: 498
+X-Ms-User-Agent: PowerApps/3.26052.11 (Web Player; AppName=33333333-3333-3333-3333-333333333333)
+Sec-Ch-Ua-Platform: "macOS"
+Authorization: Bearer <sniped>
+X-Ms-App-Id: 33333333-3333-3333-3333-333333333333
+Sec-Ch-Ua: "Not-A.Brand";v="24", "Chromium";v="146"
+Sec-Ch-Ua-Mobile: ?0
+Request-Id: 55555555-5555-5555-5555-555555555555
+Prefer: odata.continue-on-error
+Client-Session-Id: 66666666-6666-6666-6666-666666666666
+Accept: application/json
+Content-Type: multipart/mixed;boundary=batch_00000000-0000-0000-0000-000000000000
+X-Ms-Client-Session-Id: 66666666-6666-6666-6666-666666666666
+Cache-Control: no-cache, no-store
+Accept-Language: en-US
+X-Ms-Client-Request-Id: 55555555-5555-5555-5555-555555555555
+User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Origin: https://apps.powerapps.com
+Sec-Fetch-Site: cross-site
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Accept-Encoding: gzip, deflate, br
+Priority: u=1, i
+
+--batch_00000000-0000-0000-0000-000000000000
+Content-Type: application/http
+Content-Transfer-Encoding: binary
+
+GET contoso_orderses?%24orderby=createdon+desc&%24select=contoso_customer%2Ccontoso_customerorderreference%2Ccontoso_ordersid%2Ccontoso_notes%2Ccontoso_orderreference%2Ccontoso_orderstatus%2Ccontoso_requireddate%2Ccreatedon&%24count=true HTTP/1.1
+Accept: application/json
+Prefer: odata.maxpagesize=100,odata.include-annotations=*
+
+--batch_00000000-0000-0000-0000-000000000000--
